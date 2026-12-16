@@ -1,6 +1,6 @@
 /* ==========================================================================
    THE REDITUS CAMPAIGN — LIVE OVERLAY DATA
-   Saved from the control panel (control.html) on 2026-12-08, 7:35:02 p.m..
+   Saved from the control panel (control.html) on 2026-12-15, 8:08:48 p.m..
    You can still edit this by hand; the control panel will read it back.
    Bump `build` only when the overlay CODE changes (forces a full reload).
    ========================================================================== */
@@ -8,7 +8,7 @@
 window.REDITUS = {
   "build": 15,
   "show": {
-    "episode": 120,
+    "episode": 121,
     "schedule": "Every Tuesday @ 8:00PM EST"
   },
   "gm": {
