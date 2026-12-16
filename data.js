@@ -1,6 +1,6 @@
 /* ==========================================================================
    THE REDITUS CAMPAIGN — LIVE OVERLAY DATA
-   Saved from the control panel (control.html) on 2026-12-15, 8:08:48 p.m..
+   Saved from the control panel (control.html) on 2026-12-15, 8:09:11 p.m..
    You can still edit this by hand; the control panel will read it back.
    Bump `build` only when the overlay CODE changes (forces a full reload).
    ========================================================================== */
@@ -96,7 +96,7 @@ window.REDITUS = {
       "id": "felix",
       "name": "Felix",
       "fullName": "Felix Tinkerspark",
-      "seat": false,
+      "seat": true,
       "mode": "cam",
       "ticker": true,
       "level": 11,
